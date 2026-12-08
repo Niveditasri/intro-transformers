@@ -43,4 +43,7 @@ a warning about unauthenticated requests; that is informational, and the
 download can still succeed.
 
 ## Output
-![alt text](image.png)
+
+Here is the terminal output from running the script:
+
+![Terminal output showing GPT-2 text generation](image.png)
